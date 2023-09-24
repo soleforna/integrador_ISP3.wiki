@@ -16,7 +16,7 @@
 * Se realizo la creacion de la base de datos.
 
 ## 24/09 
-* Se realizo diagrama entidad relacion.
+* Se realizo el diagrama modelo relacional.
 
 
 
