@@ -1,11 +1,11 @@
 # Sprint Planning Meeting
 
-## 20/09 
+## 20/08 
 * Definimos el proyecto a desarrollar.
 
-## 25/09
+## 25/08
 * Redactamos el documento IEEE830 y especificaciones técnicas.
 
-## 31/09 
+## 31/08
 * Finalizamos la redacción de las especificaciones técnicas.
 
