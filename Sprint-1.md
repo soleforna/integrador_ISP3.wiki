@@ -19,5 +19,8 @@
 * Se realizo el diagrama modelo relacional.
 
 
+## 27/09 
+* Se concluyeron las principales activities de la app. 
 
-
+## 28/09 
+* Revisión del funcionamiento y preparación del video demostrativo de la navegabilidad. 
