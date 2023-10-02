@@ -1,0 +1,2 @@
+El integrante del Equipo de trabajo Juan Salinas se incorporó este semestre como nuevo integrante y por inconvenientes propios de caracter personal no ha realizado contribución en el proyecto. Tampoco ha dado confirmación sobre su continuidad en la carrera, así como tampoco ha manifestado su intención concreta de continuar con el proyecto.
+Por tal motivo, consideramos que no continuará en este equipo.
