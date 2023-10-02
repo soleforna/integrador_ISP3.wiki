@@ -10,6 +10,6 @@ En un apartado de la wiki hemos dejado la documentación respectiva a las prueba
 ### **Desarrollo frontend de la aplicación**
 Hemos desarrollado el diseño de la aplicación de manera que sea posible la navegabilidad correspondiente a las activities de Registro, Iniciar Sesión, Tus Contraseñas, Guardar contraseñas y Editar Contraseña. Según diseño: [Diseño en Figma](https://www.figma.com/file/KFlMMbKKyLtDKM6YJ2lYhA/PassKeeper?type=design&node-id=0%3A1&mode=design&t=g2lD7D1YgjGEaVMF-1)
 
-### **Desarrollo frontend de la aplicación**
+### **Desarrollo backend de la aplicación**
 Hemos decidido por iniciativa propia iniciar con la elaboración del backend de la aplicación. 
 De tal manera utilizando la tecnología Flask y postgre SQL hemos desarrollado una API que será aprovechada en el siguiente sprint. 
