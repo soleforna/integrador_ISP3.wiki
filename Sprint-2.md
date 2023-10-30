@@ -28,3 +28,10 @@
 ## 28/10
 * Se realizo el método de borrar una contraseña guardada con su respectiva alerta de confirmación y de cancelación de la misma.
 
+## 29/10
+* Se realizo método para ver una contraseña guardada y editar la misma.
+* Se agrego accesibilidad de la app
+
+## 30/10
+* Se corrigieron algunos errores en diseño y en alerta.
+
