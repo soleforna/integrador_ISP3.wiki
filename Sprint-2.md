@@ -6,7 +6,7 @@
 ## 08/10
 * Se realizo el método de registro de usuarios con sus respectivas validaciones y alertas
 
-## 13/20
+## 13/10
 * Se realizaron los métodos para copiar la contraseña y generar una contraseña segura.
 
 ## 17/10 
